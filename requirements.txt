@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+xgboost
+shap
+dvc
+jupyter
+ipykernel
+pytest
+flake8
+statsmodels
