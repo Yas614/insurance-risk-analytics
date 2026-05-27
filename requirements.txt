@@ -12,3 +12,4 @@ ipykernel
 pytest
 flake8
 statsmodels
+missingno
